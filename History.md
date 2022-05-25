@@ -5,3 +5,9 @@
 * add 6 new operators
 
 `+=` `-=` `/=` `*=` `&&` `||`
+
+* add 3 new keywords
+
+`return` `break` `continue`
+
+* fix folding bug: `Case of`
